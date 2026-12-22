@@ -1,0 +1,14 @@
+numpy==2.2.3
+scipy==1.15.1
+pandas==2.2.3
+matplotlib==3.10.0
+seaborn==0.13.2
+ipywidgets==8.1.5
+websocket-client
+requests==2.32.3
+streamlit
+scikit-learn
+jupyter>=1.0.0
+notebook>=7.0.0
+nbformat>=5.9.0
+ipywidgets>=8.0.0
