@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local
+.DS_Store
+/lse_doc.md
+/lse_http_doc.md
+projet_trading_options/gex_history.db
